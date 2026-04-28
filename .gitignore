@@ -1,0 +1,6 @@
+.planning/
+CLAUD.md
+.ipynb_checkpoints/
+.claude
+__pycache__/
+.DS_Store
